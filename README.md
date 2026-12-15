@@ -35,22 +35,22 @@ and enterprise-level cloud projects.
 
 | Exam | Learning Path | Repository |
 | :--- | :--- | :--- |
-| AZ-900 | Microsoft Azure Fundamentals | [View Course](REPO_URL) |
-| AZ-104 | Microsoft Azure Administrator | [View Course](REPO_URL) |
+| AZ-900 | Microsoft Azure Fundamentals | [View Course](https://github.com/Irfaanpk/Azure-Zero-to-Hero) |
+| AZ-104 | Microsoft Azure Administrator | [View Course](https://github.com/Irfaanpk/Azure-Zero-to-Hero) |
 
 ### 02 — Networking & Architecture
 
 | Exam | Learning Path | Repository |
 | :--- | :--- | :--- |
-| AZ-700 | Azure Network Engineer | [View Course](REPO_URL) |
-| AZ-305 | Azure Solutions Architect | [View Course](REPO_URL) |
+| AZ-700 | Azure Network Engineer | [View Course](https://github.com/Irfaanpk/Azure-Networking-Zero-to-Hero) |
+| AZ-305 | Azure Solutions Architect | [View Course](https://github.com/Irfaanpk/Azure-Solution-Architect-Zero-to-Hero) |
 
 ### 03 — Development & DevOps
 
 | Exam | Learning Path | Repository |
 | :--- | :--- | :--- |
 | AZ-204 | Azure Developer | [View Course](REPO_URL) |
-| AZ-400 | Azure DevOps Engineer | [View Course](REPO_URL) |
+| AZ-400 | Azure DevOps Engineer | [View Course](https://github.com/Irfaanpk/Azure-DevOps-Zero-to-Hero) |
 
 ### 04 — Security & Identity
 
@@ -60,7 +60,7 @@ and enterprise-level cloud projects.
 | SC-200 | Security Operations Analyst | [View Course](REPO_URL) |
 | SC-300 | Identity and Access Administrator | [View Course](REPO_URL) |
 | SC-100 | Cybersecurity Architect | [View Course](REPO_URL) |
-| SC-500 | Cloud and AI Security | [View Course](REPO_URL) |
+| SC-500 | Cloud and AI Security | [View Course](https://github.com/Irfaanpk/Azure-Cloud-and-AI-Security-Zero-to-Hero) |
 
 ### 05 — Artificial Intelligence & Data
 
@@ -87,7 +87,7 @@ Practical implementations focused on real-world cloud environments and enterpris
 
 | Project Repository | Focus Area | Access |
 | :--- | :--- | :--- |
-| Azure Advanced Projects | Enterprise Cloud Infrastructure | [Explore](REPO_URL) |
+| Azure Advanced Projects | Enterprise Cloud Infrastructure | [Explore](https://github.com/Irfaanpk/Azure-Cloud-and-AI-Security-Zero-to-Hero) |
 | Azure Networking Projects | Networking and Connectivity | [Explore](REPO_URL) |
 | Azure DevOps Projects | CI/CD and Automation | [Explore](REPO_URL) |
 | Azure Security Projects | Security and Governance | [Explore](REPO_URL) |
@@ -149,7 +149,7 @@ Cloud & DevOps Engineer
 
 Cloud Engineering | Infrastructure Automation | Security | AI
 
-[GitHub](https://github.com/USERNAME)
+[GitHub](https://github.com/Irfaanpk)
 
 ---
 
