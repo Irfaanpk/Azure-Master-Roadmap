@@ -1,147 +1,165 @@
 
 <div align="center">
 
-# ☁️ Microsoft Azure Learning Hub
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="100" alt="Microsoft Azure"/>
 
-### Zero to Hero | Learn • Build • Deploy • Secure
+# Microsoft Azure Learning Hub
 
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Cloud Computing](https://img.shields.io/badge/Cloud-Computing-0078D4?style=for-the-badge)
-![DevOps](https://img.shields.io/badge/DevOps-Engineering-24292E?style=for-the-badge)
-![Hands-on Labs](https://img.shields.io/badge/Hands--on-Labs-2EA44F?style=for-the-badge)
+### A Complete Zero-to-Hero Learning Platform
 
-A centralized collection of Microsoft Azure Zero-to-Hero courses, certification guides, hands-on labs, and real-world cloud projects.
+Microsoft Azure | Cloud Engineering | DevOps | Security | AI
 
-**Beginner → Intermediate → Advanced**
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Level](https://img.shields.io/badge/Level-Beginner_to_Advanced-0078D4?style=flat-square)
+![Learning](https://img.shields.io/badge/Learning-Hands_on-0078D4?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Actively_Maintained-2EA44F?style=flat-square)
+
+---
+
+A centralized collection of Microsoft Azure learning resources, 
+Zero-to-Hero courses, certification guides, hands-on labs, 
+and enterprise-level cloud projects.
+
+[Learning Paths](#learning-paths) •
+[Hands-on Projects](#hands-on-projects) •
+[Technologies](#technologies) •
+[Resources](#official-resources)
 
 </div>
 
 ---
 
-## 📚 Azure Learning Paths
+## Learning Paths
 
-### ☁️ Cloud Fundamentals & Administration
+### 01 — Cloud Fundamentals & Administration
 
-| Certification | Learning Path | Repository |
-| :--- | :--- | :---: |
-| `AZ-900` | Microsoft Azure Fundamentals | [Explore →](REPO_URL) |
-| `AZ-104` | Azure Administrator | [Explore →](REPO_URL) |
+| Exam | Learning Path | Repository |
+| :--- | :--- | :--- |
+| AZ-900 | Microsoft Azure Fundamentals | [View Course](REPO_URL) |
+| AZ-104 | Microsoft Azure Administrator | [View Course](REPO_URL) |
 
-### 🌐 Networking & Architecture
+### 02 — Networking & Architecture
 
-| Certification | Learning Path | Repository |
-| :--- | :--- | :---: |
-| `AZ-700` | Azure Network Engineer | [Explore →](REPO_URL) |
-| `AZ-305` | Azure Solutions Architect | [Explore →](REPO_URL) |
+| Exam | Learning Path | Repository |
+| :--- | :--- | :--- |
+| AZ-700 | Azure Network Engineer | [View Course](REPO_URL) |
+| AZ-305 | Azure Solutions Architect | [View Course](REPO_URL) |
 
-### ♾️ Development & DevOps
+### 03 — Development & DevOps
 
-| Certification | Learning Path | Repository |
-| :--- | :--- | :---: |
-| `AZ-204` | Azure Developer | [Explore →](REPO_URL) |
-| `AZ-400` | Azure DevOps Engineer | [Explore →](REPO_URL) |
+| Exam | Learning Path | Repository |
+| :--- | :--- | :--- |
+| AZ-204 | Azure Developer | [View Course](REPO_URL) |
+| AZ-400 | Azure DevOps Engineer | [View Course](REPO_URL) |
 
-### 🔐 Security & Identity
+### 04 — Security & Identity
 
-| Certification | Learning Path | Repository |
-| :--- | :--- | :---: |
-| `SC-900` | Security, Compliance & Identity Fundamentals | [Explore →](REPO_URL) |
-| `SC-200` | Security Operations Analyst | [Explore →](REPO_URL) |
-| `SC-300` | Identity and Access Administrator | [Explore →](REPO_URL) |
-| `SC-100` | Cybersecurity Architect | [Explore →](REPO_URL) |
-| `Security` | Cloud and AI Security | [Explore →](REPO_URL) |
+| Exam | Learning Path | Repository |
+| :--- | :--- | :--- |
+| SC-900 | Security, Compliance and Identity Fundamentals | [View Course](REPO_URL) |
+| SC-200 | Security Operations Analyst | [View Course](REPO_URL) |
+| SC-300 | Identity and Access Administrator | [View Course](REPO_URL) |
+| SC-100 | Cybersecurity Architect | [View Course](REPO_URL) |
+| — | Cloud and AI Security | [View Course](REPO_URL) |
 
-### 🤖 Artificial Intelligence & Data
+### 05 — Artificial Intelligence & Data
 
 | Learning Path | Repository |
-| :--- | :---: |
-| Azure AI Fundamentals | [Explore →](REPO_URL) |
-| Azure AI Engineering | [Explore →](REPO_URL) |
-| Azure Data Fundamentals | [Explore →](REPO_URL) |
-| Azure Generative AI | [Explore →](REPO_URL) |
+| :--- | :--- |
+| Azure AI Fundamentals | [View Course](REPO_URL) |
+| Azure AI Engineering | [View Course](REPO_URL) |
+| Azure Generative AI | [View Course](REPO_URL) |
+| Azure Data Fundamentals | [View Course](REPO_URL) |
 
-### 🖥️ Hybrid Cloud & Modern Workplace
+### 06 — Hybrid Cloud & Modern Workplace
 
-| Certification | Learning Path | Repository |
-| :--- | :--- | :---: |
-| `AZ-800/801` | Microsoft Hybrid Cloud | [Explore →](REPO_URL) |
-| `MD-102` | Microsoft Endpoint Administrator | [Explore →](REPO_URL) |
-| `MS-102` | Microsoft 365 Administrator | [Explore →](REPO_URL) |
-
----
-
-## 🚀 Hands-on Projects
-
-| Repository | Focus Area | Access |
-| :--- | :--- | :---: |
-| Azure Advanced Projects | Enterprise Cloud Architecture | [View →](REPO_URL) |
-| Azure Networking Projects | Cloud Networking & Connectivity | [View →](REPO_URL) |
-| Azure DevOps Projects | CI/CD & Automation | [View →](REPO_URL) |
-| Azure Security Projects | Cloud Security & Governance | [View →](REPO_URL) |
+| Exam | Learning Path | Repository |
+| :--- | :--- | :--- |
+| AZ-800 / AZ-801 | Microsoft Hybrid Cloud | [View Course](REPO_URL) |
+| MD-102 | Microsoft Endpoint Administrator | [View Course](REPO_URL) |
+| MS-102 | Microsoft 365 Administrator | [View Course](REPO_URL) |
 
 ---
 
-## 🛠️ Technologies & Tools
+## Hands-on Projects
+
+Practical implementations focused on real-world cloud environments and enterprise architecture.
+
+| Project Repository | Focus Area | Access |
+| :--- | :--- | :--- |
+| Azure Advanced Projects | Enterprise Cloud Infrastructure | [Explore](REPO_URL) |
+| Azure Networking Projects | Networking and Connectivity | [Explore](REPO_URL) |
+| Azure DevOps Projects | CI/CD and Automation | [Explore](REPO_URL) |
+| Azure Security Projects | Security and Governance | [Explore](REPO_URL) |
+
+---
+
+## Technologies
 
 <div align="center">
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Bicep](https://img.shields.io/badge/Azure_Bicep-0078D4?style=for-the-badge)
-![Azure CLI](https://img.shields.io/badge/Azure_CLI-0078D4?style=for-the-badge)
-![Microsoft Entra](https://img.shields.io/badge/Microsoft_Entra-0078D4?style=for-the-badge)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="45" alt="Azure"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" width="45" alt="Azure DevOps"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" width="45" alt="Terraform"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="45" alt="Kubernetes"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="45" alt="Docker"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" width="45" alt="Ansible"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="45" alt="PowerShell"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="45" alt="Linux"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" alt="Git"/>
+
+<br/><br/>
+
+Azure · Azure DevOps · Terraform · Kubernetes · Docker
+
+Ansible · PowerShell · Linux · Git · ARM · Bicep
 
 </div>
 
 ---
 
-## 📖 Official Resources
+## Official Resources
 
-| Resource | Link |
-| :--- | :---: |
-| Microsoft Learn | [Visit →](https://learn.microsoft.com/) |
-| Azure Documentation | [Visit →](https://learn.microsoft.com/en-us/azure/) |
-| Microsoft Certifications | [Visit →](https://learn.microsoft.com/en-us/credentials/) |
-| Azure Architecture Center | [Visit →](https://learn.microsoft.com/en-us/azure/architecture/) |
-| Azure Well-Architected Framework | [Visit →](https://learn.microsoft.com/en-us/azure/well-architected/) |
-| Azure Cloud Adoption Framework | [Visit →](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/) |
-
----
-
-## 👨‍💻 Maintainer
-
-<div align="center">
-
-### Muhammed Irfan P K
-
-**Cloud & DevOps Engineer**
-
-Cloud Computing | DevOps | Cybersecurity | AI
-
-</div>
+| Resource | Access |
+| :--- | :--- |
+| Microsoft Learn | [Visit](https://learn.microsoft.com/) |
+| Azure Documentation | [Visit](https://learn.microsoft.com/en-us/azure/) |
+| Microsoft Certifications | [Visit](https://learn.microsoft.com/en-us/credentials/) |
+| Azure Architecture Center | [Visit](https://learn.microsoft.com/en-us/azure/architecture/) |
+| Azure Well-Architected Framework | [Visit](https://learn.microsoft.com/en-us/azure/well-architected/) |
+| Azure Cloud Adoption Framework | [Visit](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/) |
 
 ---
 
 <div align="center">
 
-### ⭐ Support This Repository
+## Maintainer
 
-If you find this learning hub useful, consider giving it a star.
+**Muhammed Irfan P K**
 
-![GitHub Stars](https://img.shields.io/github/stars/USERNAME/Azure-Learning-Hub?style=for-the-badge&color=0078D4)
-![GitHub Forks](https://img.shields.io/github/forks/USERNAME/Azure-Learning-Hub?style=for-the-badge&color=0078D4)
+Cloud & DevOps Engineer
+
+Cloud Engineering | Infrastructure Automation | Security | AI
+
+[GitHub](https://github.com/USERNAME)
 
 ---
 
-**Learn. Build. Automate. Innovate.**
+If you find this repository useful, consider giving it a star.
 
-Made with 💙 for the Microsoft Azure Community.
+![Stars](https://img.shields.io/github/stars/USERNAME/Azure-Learning-Hub?style=flat-square&color=0078D4)
+![Forks](https://img.shields.io/github/forks/USERNAME/Azure-Learning-Hub?style=flat-square&color=0078D4)
+
+**Learn. Build. Deploy. Innovate.**
+
+Copyright © Azure Learning Hub
 
 </div>
