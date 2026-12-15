@@ -60,7 +60,7 @@ and enterprise-level cloud projects.
 | SC-200 | Security Operations Analyst | [View Course](REPO_URL) |
 | SC-300 | Identity and Access Administrator | [View Course](REPO_URL) |
 | SC-100 | Cybersecurity Architect | [View Course](REPO_URL) |
-| — | Cloud and AI Security | [View Course](REPO_URL) |
+| SC-500 | Cloud and AI Security | [View Course](REPO_URL) |
 
 ### 05 — Artificial Intelligence & Data
 
